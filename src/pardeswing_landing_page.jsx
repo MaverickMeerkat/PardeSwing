@@ -247,7 +247,7 @@ export default function PardeSwingLandingPage() {
 
 
       <section id="courses" className="bg-[#f2eee5] py-20">
-        <div className="max-w-6xl mx-auto px-6">
+        <div className="max-w-[100rem] mx-auto px-6">
           <div className="text-center mb-12">
             <p className="text-sm uppercase tracking-[0.3em] text-neutral-500 mb-3">
               מסלול הלימוד
