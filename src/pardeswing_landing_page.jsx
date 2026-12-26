@@ -81,7 +81,7 @@ function CourseGroup({ title, subtitle, courses, dark = false }) {
 }
 
 export default function PardeSwingLandingPage() {
-  const danceStyles = ["Lindy Hop", "Charleston", "Balboa (soon)", "Collegiate Shag (soon)", "Lindy Hop", "Charleston"];
+  const danceStyles = ["Lindy Hop", "Charleston", "Solo Jazz", "Balboa (soon)", "Collegiate Shag (soon)", "Lindy Hop", "Charleston"];
 
   const beginnerCourses = [
     {
